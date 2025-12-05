@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <title>Eerste CSS oefening+</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="Samurai.css">
+</head>
+<body>
+
+  <div id="top" class="blok header">
+    <h1>Welkom</h1>
+    <p class="tagline">We gaan CSS mooier maken</p>
+  </div>
+
+  <div class="blok menu">
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#over" class="nav-link">Over</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </div>
+
+  <div id="home" class="blok">
+    <h2>Intro</h2>
+    <p>Voeg CSS toe, let op kleuren, schaduwen en hover.</p>
+
+    <!-- VOEG HIER EEN AFBEELDING LINK TOE -->
+    <img src="https://png.pngtree.com/png-vector/20250425/ourmid/pngtree-chocolate-chip-cookie-icon-white-background-png-image_16100260.png" alt="Cooki" class="illustratie"> 
+    <button id="actie-knop">Klik mij</button>
+  </div>
+
+  <div id="over" class="blok">
+    <h2>Over mij</h2>
+      <h3 class="kaart">Hobby</h3>
+      <p class="kaart">Coderen en design.</p>
+      <h3 class="kaart">Project</h3>
+      <p class="kaart">Een simpele website met HTML en CSS.</p>
+  </div>
+
+  <div id="contact" class="blok">
+    <h2>Contact</h2>
+    <form>
+      <label for="naam">Naam</label>
+      <input type="text" id="naam" placeholder="Jouw naam">
+    </form>
+
+     <form>
+      <label for="bericht">Bericht</label>
+      <textarea id="bericht" placeholder="Schrijf iets..."></textarea>
+      <button class="primair">Versturen</button>
+    </form>
+  </div>
+
+  <div class="blok footer">
+    <p>&copy; 2025 Mijn Site</p>
+    <a href="#top" class="terug">Terug naar boven</a>
+  </div>
+<head>
+<style>
+div {
+  background-color: rgb(210, 230, 255);
+  width: 1240px;
+  border: 5px solid rgb(148, 158, 251);
+  padding: 40px;
+  margin: 30px;
+}
+</style>
+</head>
+</body>
+</html>
